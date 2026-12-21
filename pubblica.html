@@ -6,6 +6,8 @@
 <title>Pubblica un annuncio — Vetrina Termini Imerese</title>
 <meta name="description" content="Pubblica gratis il tuo annuncio su Vetrina Termini Imerese: il modulo è riservato agli utenti registrati. L'annuncio va online dopo la verifica del gestore.">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1f4e79">
   <link rel="stylesheet" href="style.css">
 <script src="firebase-config.js"></script>
   <link rel="icon" type="image/webp" href="logo.webp">
@@ -115,5 +117,13 @@
 <a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99€</a> &middot;
 <a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
 </div>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
