@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vetrina Termini Imerese — La città, le attività e i servizi in una sola vetrina</title>
 <meta name="description" content="Vetrina Termini Imerese: la vetrina online della città di Termini Imerese — bellezze del territorio, attività e servizi locali in vetrina, annunci della comunità. Un progetto di Gianluca Bisesi.">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 <script src="firebase-config.js"></script>
   <link rel="icon" type="image/webp" href="logo.webp">
   <meta property="og:type" content="website">
@@ -30,13 +31,21 @@
     </ul>
   </nav>
 </header>
+<section class="ricerca">
+  <form id="cerca-form" class="cerca-box" autocomplete="off">
+    <input type="search" id="cerca-input" placeholder="Cerca nel sito… (es. belvedere, casa, annunci)" aria-label="Cerca nel sito">
+    <button type="submit" aria-label="Cerca"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><line x1="16" y1="16" x2="21.5" y2="21.5"></line></svg></button>
+    <div id="cerca-risultati" class="cerca-risultati"></div>
+  </form>
+</section>
+<script src="cerca.js" defer></script>
 <main>
   <h1>Termini Imerese in vetrina</h1>
   <p>Benvenuto su <strong>Vetrina Termini Imerese</strong>: una vetrina online dedicata alla nostra città — le sue bellezze, le attività e i servizi del territorio, gli annunci della comunità. Un progetto nato a Termini Imerese per far conoscere Termini Imerese.</p>
 
   <h2>Le bellezze della città</h2>
   <div class="griglia-categorie">
-    <div class="riquadro">
+    <div class="riquadro" id="belvedere">
       <h3>Il Belvedere</h3>
       <p>La terrazza sulla città e sul mare: il saluto di Termini a chi arriva.</p>
       <div class="confronto">
@@ -44,7 +53,7 @@
         <figure><img src="img/belvedere-oggi.webp" alt="Com'è oggi"><figcaption>Com'è oggi</figcaption></figure>
       </div>
     </div>
-    <div class="riquadro">
+    <div class="riquadro" id="centro-storico">
       <h3>Il centro storico</h3>
       <p>La Chiesa Madre, i vicoli e le piazze della città vecchia.</p>
       <div class="confronto">
@@ -52,7 +61,7 @@
         <figure><img src="img/centro-oggi.webp" alt="Com'è oggi — il Duomo"><figcaption>Com'è oggi — il Duomo</figcaption></figure>
       </div>
     </div>
-    <div class="riquadro">
+    <div class="riquadro" id="mare-porto">
       <h3>Il mare e il porto</h3>
       <p>Il lungomare, il porto e la costa verso Cefalù e Palermo.</p>
       <div class="confronto">
@@ -60,7 +69,7 @@
         <figure><img src="img/porto-oggi.webp" alt="Com'è oggi"><figcaption>Com'è oggi</figcaption></figure>
       </div>
     </div>
-    <div class="riquadro">
+    <div class="riquadro" id="himera">
       <h3>Himera</h3>
       <p>L'antica colonia greca e il suo parco archeologico, alle porte della città.</p>
       <div class="confronto">
@@ -70,11 +79,11 @@
     </div>
   </div>
 
-  <h2>Attività e servizi in vetrina</h2>
+  <h2 id="attivita">Attività e servizi in vetrina</h2>
   <p>Hai un'attività o offri un servizio a Termini Imerese e dintorni? Puoi comparire in questa vetrina: raccontaci cosa fai con i bottoni qui sotto. Per chi vuole di più — un sito vetrina tutto suo e le pagine social gestite — c'è l'attività <a href="https://www.vetrina2027.it" target="_blank" rel="noopener">Siti Web &amp; Social Media Manager</a>.</p>
   <p><a class="pulsante" href="mailto:contatti@vetrina2027.it">Scrivimi via email</a> <a class="pulsante pulsante-whatsapp" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20da%20Vetrina%20Termini%20Imerese" target="_blank" rel="noopener">Contattami su WhatsApp</a></p>
 
-  <h2>Annunci della comunità</h2>
+  <h2 id="annunci">Annunci della comunità</h2>
   <p>Ora puoi pubblicare i tuoi annunci anche qui, su <strong>Vetrina Termini Imerese</strong>: comprare e vendere tra privati in città, in dodici categorie. La pubblicazione è <strong>riservata agli utenti registrati</strong> ed è gratuita; ogni annuncio viene verificato dal gestore prima di andare online. Per gli annunci in tutta la zona c'è anche la <a href="https://vetrinaoccasioni.github.io" target="_blank" rel="noopener">Vetrina Occasioni</a> e per auto, moto e veicoli c'è <a href="https://vetrinaauto.space" target="_blank" rel="noopener">Vetrina Auto</a>.</p>
 
   <h2>Categorie degli annunci</h2>

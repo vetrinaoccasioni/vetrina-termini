@@ -13,7 +13,7 @@
 
 body {
   margin: 0;
-  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  font-family: "Lato", "Segoe UI", Arial, sans-serif;
   color: var(--testo);
   background: var(--sfondo);
   line-height: 1.6;
@@ -266,3 +266,24 @@ footer a { color: #ffd9ae; }
 .confronto img { width: 100%; height: 170px; object-fit: cover; border-radius: 8px; display: block; }
 .confronto figcaption { font-size: 0.85rem; font-weight: 700; color: var(--blu); margin-top: 4px; }
 @media (max-width: 640px) { .confronto img { height: 115px; } }
+
+/* Caratteri particolari e sfondo bandiera imerese */
+h1, h2, h3, header .nome-sito { font-family: "Playfair Display", Georgia, serif; }
+header .sottotitolo { font-family: "Dancing Script", cursive; font-size: 1.35rem; }
+header {
+  background: linear-gradient(rgba(15, 35, 60, 0.60), rgba(15, 35, 60, 0.60)), url("img/bandiera-termini.webp") center / cover no-repeat;
+}
+
+/* Ricerca immediata con lente, in alto su tutte le pagine */
+.ricerca { background: var(--grigio-chiaro); padding: 12px 10px; border-bottom: 1px solid #dde3e8; }
+.cerca-box { display: flex; gap: 8px; max-width: 560px; margin: 0 auto; position: relative; }
+.cerca-box input { flex: 1; min-width: 0; padding: 12px 18px; font-size: 1rem; border: 2px solid var(--blu); border-radius: 999px; outline: none; background: #fff; font-family: inherit; }
+.cerca-box button { background: var(--blu); color: #fff; border: none; border-radius: 999px; width: 48px; height: 48px; flex: 0 0 48px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.cerca-box button:hover { background: var(--blu-chiaro); }
+.cerca-risultati { display: none; position: absolute; top: 56px; left: 0; right: 0; background: #fff; border: 1px solid #d5dce2; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.13); z-index: 50; text-align: left; overflow: hidden; }
+.cerca-risultati a { display: block; padding: 10px 16px; text-decoration: none; color: var(--testo); border-bottom: 1px solid #eef1f4; }
+.cerca-risultati a:last-child { border-bottom: none; }
+.cerca-risultati a:hover { background: var(--grigio-chiaro); }
+.cerca-risultati a strong { display: block; color: var(--blu); }
+.cerca-risultati a small { color: var(--grigio); }
+.cerca-risultati .cerca-nessuno { display: block; padding: 10px 16px; color: var(--grigio); }

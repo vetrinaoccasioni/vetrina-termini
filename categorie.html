@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Categorie degli annunci — Vetrina Termini Imerese</title>
 <meta name="description" content="Le categorie degli annunci di Vetrina Termini Imerese: casa e arredamento, elettronica e informatica, veicoli e motori, immobili, lavoro e servizi, abbigliamento, sport e tempo libero, animali, bambini e giochi, strumenti e fai da te, giardino e agricoltura, varie.">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 <script src="firebase-config.js"></script>
   <link rel="icon" type="image/webp" href="logo.webp">
   <meta property="og:type" content="website">
@@ -30,6 +31,14 @@
     </ul>
   </nav>
 </header>
+<section class="ricerca">
+  <form id="cerca-form" class="cerca-box" autocomplete="off">
+    <input type="search" id="cerca-input" placeholder="Cerca nel sito… (es. belvedere, casa, annunci)" aria-label="Cerca nel sito">
+    <button type="submit" aria-label="Cerca"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><line x1="16" y1="16" x2="21.5" y2="21.5"></line></svg></button>
+    <div id="cerca-risultati" class="cerca-risultati"></div>
+  </form>
+</section>
+<script src="cerca.js" defer></script>
 <main>
   <h1>Categorie degli annunci</h1>
   <p>Gli annunci di Vetrina Termini Imerese sono divisi in dodici categorie. Per pubblicare il tuo annuncio, in qualsiasi categoria, devi essere <strong>registrato</strong>: segui le indicazioni della pagina <a href="pubblica.html">Pubblica un annuncio</a>. È gratis.</p>
