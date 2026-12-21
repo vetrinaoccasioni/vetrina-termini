@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Categorie degli annunci — Vetrina Termini Imerese</title>
+<meta name="description" content="Le categorie degli annunci di Vetrina Termini Imerese: casa e arredamento, elettronica e informatica, veicoli e motori, immobili, lavoro e servizi, abbigliamento, sport e tempo libero, animali, bambini e giochi, strumenti e fai da te, giardino e agricoltura, varie.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Categorie degli annunci — Vetrina Termini Imerese">
+  <meta property="og:description" content="Le categorie degli annunci di Vetrina Termini Imerese: casa, elettronica, veicoli, immobili, lavoro e servizi, abbigliamento, sport, animali, bambini, fai da te, giardino e varie.">
+  <meta property="og:url" content="https://vetrinaterminiimerese.fun/categorie.html">
+  <meta property="og:image" content="https://vetrinaterminiimerese.fun/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <img src="logo.webp" alt="Logo Vetrina Termini Imerese" style="display:block;margin:10px auto;max-width:200px;height:auto">
+  <p class="nome-sito">Vetrina Termini Imerese</p>
+  <p class="sottotitolo">La città, le sue attività e i suoi servizi in una sola vetrina</p>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categorie.html">Categorie</a></li>
+      <li><a href="pubblica.html">Pubblica un annuncio</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="account.html" id="auth-link">Accedi</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <h1>Categorie degli annunci</h1>
+  <p>Gli annunci di Vetrina Termini Imerese sono divisi in dodici categorie. Per pubblicare il tuo annuncio, in qualsiasi categoria, devi essere <strong>registrato</strong>: segui le indicazioni della pagina <a href="pubblica.html">Pubblica un annuncio</a>. È gratis.</p>
+
+  <div class="categoria" id="casa">
+    <h2>Casa e arredamento</h2>
+    <p>Mobili, divani, cucine, elettrodomestici, lampade e tutto quello che serve per arredare o rinnovare casa. Ideale per chi svuota una casa, trasloca o cerca un'occasione per la propria abitazione.</p>
+  </div>
+
+  <div class="categoria" id="elettronica">
+    <h2>Elettronica e informatica</h2>
+    <p>Smartphone, computer, tablet, televisori, console, stampanti e accessori tecnologici, nuovi o usati in buono stato.</p>
+  </div>
+
+  <div class="categoria" id="veicoli">
+    <h2>Veicoli e motori</h2>
+    <p>Auto e moto usate, scooter, biciclette, ricambi, pneumatici e accessori per veicoli. Ricorda di indicare sempre anno, chilometri e condizioni del mezzo.</p>
+  </div>
+
+  <div class="categoria" id="immobili">
+    <h2>Immobili</h2>
+    <p>Case e appartamenti in vendita o in affitto, locali commerciali, garage, terreni e case vacanza a Termini Imerese e dintorni.</p>
+  </div>
+
+  <div class="categoria" id="lavoro">
+    <h2>Lavoro e servizi</h2>
+    <p>Servizi offerti in zona — artigiani, assistenza, ripetizioni, piccoli lavori — e annunci di ricerca e offerta di lavoro a Termini Imerese e dintorni.</p>
+  </div>
+
+  <div class="categoria" id="abbigliamento">
+    <h2>Abbigliamento e accessori</h2>
+    <p>Vestiti, scarpe, borse, orologi e accessori per uomo, donna e bambino, nuovi o usati in ottimo stato.</p>
+  </div>
+
+  <div class="categoria" id="sport">
+    <h2>Sport e tempo libero</h2>
+    <p>Attrezzatura sportiva, biciclette, articoli per il mare e la pesca, strumenti musicali, libri e tutto per gli hobby e il tempo libero.</p>
+  </div>
+
+  <div class="categoria" id="animali">
+    <h2>Animali e accessori</h2>
+    <p>Accessori, cucce, trasportini, acquari e prodotti per la cura degli animali domestici.</p>
+  </div>
+
+  <div class="categoria" id="bambini">
+    <h2>Bambini e giochi</h2>
+    <p>Giochi, passeggini, seggiolini, vestiti per bambini e tutto quello che serve ai più piccoli e alle loro famiglie.</p>
+  </div>
+
+  <div class="categoria" id="faidate">
+    <h2>Strumenti e fai da te</h2>
+    <p>Utensili, trapani, scale, attrezzatura da lavoro e da bricolage, materiali e strumenti per casa e giardino.</p>
+  </div>
+
+  <div class="categoria" id="giardino">
+    <h2>Giardino e agricoltura</h2>
+    <p>Piante, attrezzi da giardino, decespugliatori, trattori e attrezzature agricole, prodotti della terra e per la campagna.</p>
+  </div>
+
+  <div class="categoria" id="varie">
+    <h2>Varie</h2>
+    <p>Tutto quello che non rientra nelle altre categorie: oggetti particolari, curiosità e occasioni di ogni tipo.</p>
+  </div>
+
+  <p><a class="pulsante" href="pubblica.html">Pubblica il tuo annuncio</a></p>
+</main>
+<footer>
+  <p>Vetrina Termini Imerese — progetto di Gianluca Bisesi, attività «Siti Web &amp; Social Media Manager» (<a href="https://www.vetrina2027.it" target="_blank" rel="noopener">www.vetrina2027.it</a>)</p>
+  <p>Email: <a href="mailto:contatti@vetrina2027.it">contatti@vetrina2027.it</a> · <a href="privacy.html">Privacy</a></p>
+</footer>
+<script type="module" src="auth.js"></script>
+
+<!-- RETE VETRINA -->
+<div style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb400">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb400">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb400">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb400">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
+</div>
+</body>
+</html>

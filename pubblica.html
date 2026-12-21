@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pubblica un annuncio — Vetrina Termini Imerese</title>
+<meta name="description" content="Pubblica gratis il tuo annuncio su Vetrina Termini Imerese: il modulo è riservato agli utenti registrati. L'annuncio va online dopo la verifica del gestore.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pubblica un annuncio — Vetrina Termini Imerese">
+  <meta property="og:description" content="Pubblica gratis il tuo annuncio su Vetrina Termini Imerese: il modulo è riservato agli utenti registrati. L'annuncio va online dopo la verifica del gestore.">
+  <meta property="og:url" content="https://vetrinaterminiimerese.fun/pubblica.html">
+  <meta property="og:image" content="https://vetrinaterminiimerese.fun/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header>
+  <img src="logo.webp" alt="Logo Vetrina Termini Imerese" style="display:block;margin:10px auto;max-width:200px;height:auto">
+  <p class="nome-sito">Vetrina Termini Imerese</p>
+  <p class="sottotitolo">La città, le sue attività e i suoi servizi in una sola vetrina</p>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categorie.html">Categorie</a></li>
+      <li><a href="pubblica.html">Pubblica un annuncio</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="account.html" id="auth-link">Accedi</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <h1>Pubblica il tuo annuncio, gratis</h1>
+  <p>Su Vetrina Termini Imerese gli annunci li pubblicano <strong>solo gli utenti registrati</strong>: la registrazione è gratuita e richiede un minuto. Compila il modulo qui sotto scegliendo la categoria giusta: l'annuncio entra in attesa e va online dopo la verifica del gestore.</p>
+
+  <h2>Il modulo di pubblicazione</h2>
+  <p id="avviso-login">Per usare il modulo devi prima <a href="account.html">accedere o registrarti</a>: è gratis e richiede un minuto.</p>
+  <form id="form-annuncio" class="auth-box" style="display:none">
+    <label>Titolo dell'annuncio
+      <input type="text" id="an-titolo" required maxlength="80" placeholder="Es. Divano 3 posti come nuovo">
+    </label>
+    <label>Categoria
+      <select id="an-categoria" required>
+        <option value="Casa e arredamento">Casa e arredamento</option>
+        <option value="Elettronica e informatica">Elettronica e informatica</option>
+        <option value="Veicoli e motori">Veicoli e motori</option>
+        <option value="Immobili">Immobili</option>
+        <option value="Lavoro e servizi">Lavoro e servizi</option>
+        <option value="Abbigliamento e accessori">Abbigliamento e accessori</option>
+        <option value="Sport e tempo libero">Sport e tempo libero</option>
+        <option value="Animali e accessori">Animali e accessori</option>
+        <option value="Bambini e giochi">Bambini e giochi</option>
+        <option value="Strumenti e fai da te">Strumenti e fai da te</option>
+        <option value="Giardino e agricoltura">Giardino e agricoltura</option>
+        <option value="Varie">Varie</option>
+      </select>
+    </label>
+    <label>Descrizione
+      <textarea id="an-descrizione" required rows="4" maxlength="600" placeholder="Cosa vendi o offri, condizioni, eventuali difetti"></textarea>
+    </label>
+    <label>Prezzo
+      <input type="text" id="an-prezzo" required maxlength="30" placeholder="Es. 120 € oppure Trattabile">
+    </label>
+    <label>Zona
+      <input type="text" id="an-zona" required maxlength="50" placeholder="Es. Termini Imerese">
+    </label>
+    <button type="submit" class="pulsante">Invia l'annuncio</button>
+    <p class="nota">L'annuncio entra in attesa e viene pubblicato dopo la verifica del gestore. Puoi seguire lo stato dei tuoi annunci in <a href="account.html">Il mio account</a>. Per le foto o per chiarimenti scrivici a <a href="mailto:contatti@vetrina2027.it">contatti@vetrina2027.it</a>.</p>
+  </form>
+  <p id="annuncio-msg" class="auth-msg" style="display:none"></p>
+
+  <h2>Cosa scrivere nell'annuncio</h2>
+  <ul class="elenco">
+    <li><strong>Titolo</strong>: breve e chiaro (es. «Divano 3 posti come nuovo»).</li>
+    <li><strong>Categoria</strong>: quella giusta tra le dodici dell'elenco <a href="categorie.html">Categorie</a>.</li>
+    <li><strong>Descrizione</strong>: cosa vendi o offri, condizioni dell'oggetto, eventuali difetti.</li>
+    <li><strong>Prezzo</strong>: il prezzo richiesto, oppure «trattabile».</li>
+    <li><strong>Zona</strong>: paese o quartiere dove si trova l'oggetto (es. Termini Imerese, Trabia, Bagheria).</li>
+  </ul>
+
+  <h2>Regole base</h2>
+  <ul class="elenco">
+    <li>Solo <strong>annunci veri</strong>: oggetti che possiedi davvero o servizi che offri davvero.</li>
+    <li><strong>Niente oggetti illegali</strong> o la cui vendita è vietata dalla legge.</li>
+    <li><strong>Niente dati personali di terzi</strong>: non pubblicare numeri di telefono, indirizzi o foto di altre persone senza il loro consenso.</li>
+    <li>Un annuncio per oggetto: quando lo vendi, avvisaci via email e lo togliamo dalla vetrina.</li>
+    <li>Ci riserviamo di non pubblicare annunci incompleti, ingannevoli o non adatti alla vetrina.</li>
+  </ul>
+</main>
+<footer>
+  <p>Vetrina Termini Imerese — progetto di Gianluca Bisesi, attività «Siti Web &amp; Social Media Manager» (<a href="https://www.vetrina2027.it" target="_blank" rel="noopener">www.vetrina2027.it</a>)</p>
+  <p>Email: <a href="mailto:contatti@vetrina2027.it">contatti@vetrina2027.it</a> · <a href="privacy.html">Privacy</a></p>
+</footer>
+<script type="module" src="auth.js"></script>
+<script type="module" src="annunci.js"></script>
+
+<!-- RETE VETRINA -->
+<div style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb400">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb400">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb400">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb400">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
+</div>
+</body>
+</html>
