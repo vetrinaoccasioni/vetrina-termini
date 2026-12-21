@@ -258,3 +258,11 @@ footer a { color: #ffd9ae; }
   h1 { font-size: 1.5rem; }
   nav ul { gap: 0.3rem 0.9rem; }
 }
+
+/* Bottoni contatti e confronti com'era / com'è */
+.pulsante-whatsapp { background: #25d366; }
+.confronto { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.confronto figure { margin: 0; }
+.confronto img { width: 100%; height: 170px; object-fit: cover; border-radius: 8px; display: block; }
+.confronto figcaption { font-size: 0.85rem; font-weight: 700; color: var(--blu); margin-top: 4px; }
+@media (max-width: 640px) { .confronto img { height: 115px; } }
