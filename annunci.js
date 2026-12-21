@@ -11,7 +11,7 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import {
-  getFirestore, collection, addDoc, query, where, orderBy, limit,
+  getFirestore, collection, addDoc, query, where, limit,
   getDocs, serverTimestamp
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
@@ -23,6 +23,7 @@ if (cfg.apiKey && cfg.apiKey !== "DA_INSERIRE") {
   const auth = getAuth(app);
   const db = getFirestore(app);
 
+  function ordina(lista){return lista.sort(function(x,y){return (((y.creato||{}).seconds)||0)-(((x.creato||{}).seconds)||0);});}
   function esc(s) {
     return String(s ?? "").replace(/[&<>"']/g, (c) => ({
       "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -61,12 +62,13 @@ if (cfg.apiKey && cfg.apiKey !== "DA_INSERIRE") {
     (async () => {
       try {
         const q = query(collection(db, "annunci"),
-          where("stato", "==", "approvato"), orderBy("creato", "desc"), limit(60));
+          where("stato", "==", "approvato"), limit(60));
         const snap = await getDocs(q);
         snap.forEach((d) => {
           const a = d.data();
           if (a.sito === SITO) annunci.push(a);
         });
+        ordina(annunci);
         mostra();
       } catch (e) {
         vetrina.innerHTML = '<div class="segnaposto"><p>La vetrina degli annunci è appena partita: registrati gratis e pubblica il primo annuncio dalla pagina <a href="pubblica.html">Pubblica un annuncio</a>.</p></div>';
@@ -83,13 +85,14 @@ if (cfg.apiKey && cfg.apiKey !== "DA_INSERIRE") {
       if (!u) { miei.innerHTML = ""; return; }
       try {
         const q = query(collection(db, "annunci"),
-          where("uid", "==", u.uid), orderBy("creato", "desc"));
+          where("uid", "==", u.uid));
         const snap = await getDocs(q);
         const mieiAnnunci = [];
         snap.forEach((d) => {
           const a = d.data();
           if (a.sito === SITO) mieiAnnunci.push(a);
         });
+        ordina(mieiAnnunci);
         if (!mieiAnnunci.length) {
           miei.innerHTML = "<p>Non hai ancora inviato annunci su Vetrina Termini Imerese. <a href=\"pubblica.html\">Pubblica il primo</a>.</p>";
           return;
