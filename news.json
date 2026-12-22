@@ -1,6 +1,33 @@
 {
- "aggiornato": "2026-12-22T16:29:26+01:00",
+ "aggiornato": "2026-12-22T20:29:51+01:00",
  "notizie": [
+  {
+   "categoria": "Festa",
+   "data_evento": "Dal 30 gennaio al 9 febbraio 2027 (sfilate 31 gennaio, 7 e 9 febbraio)",
+   "data_pubblicazione": "2026-12-22",
+   "fonte_nome": "CustonaciWeb — Carnevale di Termini Imerese 2027",
+   "fonte_url": "https://custonaciweb.it/events/carnevale-termitano-termini-imerese/",
+   "riassunto": "Torna il Carnevale storico di Termini Imerese, tra i più antichi di Sicilia: in gara sei carri allegorici in cartapesta, affiancati dal tradizionale Carro dei Nanni e dai gruppi a piedi. Le sfilate sono in programma domenica 31 gennaio, domenica 7 e martedì grasso 9 febbraio, con i carri in mostra sabato 6 febbraio; orari e programma degli spettacoli saranno comunicati dal Comune.",
+   "titolo": "Carnevale Termitano 2027: sei carri in gara e il Carro dei Nanni"
+  },
+  {
+   "categoria": "Mostra",
+   "data_evento": "Dal 5 dicembre 2026 al 7 gennaio 2027",
+   "data_pubblicazione": "2026-12-22",
+   "fonte_nome": "Piazza in Festa — Eventi a Termini Imerese",
+   "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese",
+   "riassunto": "Al Museo Civico di Termini Imerese è in corso una mostra dedicata ai presepi dal mondo: un percorso tra tradizioni e rappresentazioni della Natività di paesi diversi, visitabile per tutto il periodo delle feste fino al 7 gennaio.",
+   "titolo": "«Viaggio intorno al Mondo del Presepe» al Museo Civico"
+  },
+  {
+   "categoria": "Mostra",
+   "data_evento": "Dal 5 dicembre 2026 al 7 gennaio 2027",
+   "data_pubblicazione": "2026-12-22",
+   "fonte_nome": "Piazza in Festa — Eventi a Termini Imerese",
+   "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese",
+   "riassunto": "La Chiesa Maria SS. della Misericordia ospita «Nativity», una mostra di presepi aperta per tutto il periodo natalizio fino al 7 gennaio: un'occasione per vedere da vicino presepi artigianali e scene della Natività nel cuore della città.",
+   "titolo": "Mostra di presepi «Nativity» alla Chiesa della Misericordia"
+  },
   {
    "categoria": "Festa",
    "data_evento": "31 dicembre 2026, dalle ore 21:00",
