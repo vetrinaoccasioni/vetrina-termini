@@ -267,11 +267,11 @@ footer a { color: #ffd9ae; }
 .confronto figcaption { font-size: 0.85rem; font-weight: 700; color: var(--blu); margin-top: 4px; }
 @media (max-width: 640px) { .confronto img { height: 115px; } }
 
-/* Caratteri particolari e sfondo bandiera imerese */
+/* Caratteri particolari e sfondo nei colori imeresi (verde e amaranto, niente bandiera ufficiale) */
 h1, h2, h3, header .nome-sito { font-family: "Playfair Display", Georgia, serif; }
 header .sottotitolo { font-family: "Dancing Script", cursive; font-size: 1.35rem; }
 header {
-  background: linear-gradient(rgba(15, 35, 60, 0.60), rgba(15, 35, 60, 0.60)), url("img/bandiera-termini.webp") center / cover no-repeat;
+  background: linear-gradient(rgba(15, 35, 60, 0.60), rgba(15, 35, 60, 0.60)), url("img/sfondo-colori.webp") center / cover no-repeat;
 }
 
 /* Ricerca immediata con lente, in alto su tutte le pagine */
