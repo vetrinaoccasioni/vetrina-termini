@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News da Termini Imerese — Eventi, sagre, feste e inaugurazioni | Vetrina Termini Imerese</title>
+<meta name="description" content="Le news di Termini Imerese su Vetrina Termini Imerese: eventi, sagre, feste, inaugurazioni e nuove aperture in città, raccolte e aggiornate ogni due ore.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1f4e79">
+  <link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="News da Termini Imerese — Eventi, sagre, feste e inaugurazioni">
+  <meta property="og:description" content="Eventi, sagre, feste e inaugurazioni a Termini Imerese, raccolti e aggiornati ogni due ore su Vetrina Termini Imerese.">
+  <meta property="og:url" content="https://vetrinaterminiimerese.fun/news.html">
+  <meta property="og:image" content="https://vetrinaterminiimerese.fun/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+<style>
+.news-card{text-align:left}
+.news-cat{display:inline-block;background:#1f4e79;color:#fff;border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
+.news-data{color:#8a6d1f;font-weight:700;margin:2px 0 8px}
+.news-fonte{font-size:.9rem;margin-top:10px}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.webp" alt="Logo Vetrina Termini Imerese" style="display:block;margin:10px auto;max-width:200px;height:auto">
+  <p class="nome-sito">Vetrina Termini Imerese</p>
+  <p class="sottotitolo">La città, le sue attività e i suoi servizi in una sola vetrina</p>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="categorie.html">Categorie</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="pubblica.html">Pubblica un annuncio</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="account.html" id="auth-link">Accedi</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <h1>News da Termini Imerese</h1>
+  <p>Eventi, sagre, feste, inaugurazioni e nuove aperture in città: le notizie le raccogliamo noi e la pagina si aggiorna <strong>ogni due ore</strong>. Solo Termini Imerese, niente altro.</p>
+  <p id="news-aggiornato" style="color:#666"></p>
+  <div id="news-lista" class="griglia-categorie">
+    <div class="segnaposto"><p>Caricamento delle news…</p></div>
+  </div>
+  <p>Hai un evento, una sagra o un'inaugurazione da segnalare? Scrivici con i bottoni qui sotto e lo aggiungiamo alle news.</p>
+  <p><a class="pulsante" href="mailto:contatti@vetrina2027.it">Scrivimi via email</a> <a class="pulsante pulsante-whatsapp" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20segnalare%20un%20evento%20per%20le%20News%20di%20Vetrina%20Termini%20Imerese" target="_blank" rel="noopener">Contattami su WhatsApp</a></p>
+</main>
+<footer>
+  <p>Vetrina Termini Imerese — progetto di Gianluca Bisesi, attività «Siti Web &amp; Social Media Manager» (<a href="https://www.vetrina2027.it" target="_blank" rel="noopener">www.vetrina2027.it</a>)</p>
+  <p><a class="pulsante" href="mailto:contatti@vetrina2027.it">Scrivimi via email</a> <a class="pulsante pulsante-whatsapp" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20da%20Vetrina%20Termini%20Imerese" target="_blank" rel="noopener">Contattami su WhatsApp</a></p>
+  <p><a href="privacy.html">Privacy e cookie</a></p>
+</footer>
+<script type="module" src="auth.js"></script>
+<script>
+fetch("news.json", {cache: "no-store"})
+  .then(function (r) { return r.json(); })
+  .then(function (d) {
+    var box = document.getElementById("news-lista");
+    var agg = document.getElementById("news-aggiornato");
+    if (d.aggiornato) {
+      var dt = new Date(d.aggiornato);
+      agg.textContent = "Ultimo aggiornamento: " + dt.toLocaleDateString("it-IT") + " alle " + dt.toLocaleTimeString("it-IT", {hour: "2-digit", minute: "2-digit"});
+    }
+    if (!d.notizie || !d.notizie.length) {
+      box.innerHTML = '<div class="segnaposto"><p>Al momento non ci sono news: torna a trovarci, la pagina si aggiorna ogni due ore.</p></div>';
+      return;
+    }
+    box.innerHTML = "";
+    d.notizie.forEach(function (n) {
+      var card = document.createElement("article");
+      card.className = "riquadro news-card";
+      var h = "";
+      if (n.categoria) h += '<span class="news-cat"></span>';
+      h += "<h3></h3>";
+      if (n.data_evento) h += '<p class="news-data">📅 </p>';
+      h += "<p class=\"news-testo\"></p>";
+      if (n.fonte_url) h += '<p class="news-fonte">Fonte: <a target="_blank" rel="noopener"></a></p>';
+      card.innerHTML = h;
+      if (n.categoria) card.querySelector(".news-cat").textContent = n.categoria;
+      card.querySelector("h3").textContent = n.titolo || "";
+      if (n.data_evento) card.querySelector(".news-data").appendChild(document.createTextNode(n.data_evento));
+      card.querySelector(".news-testo").textContent = n.riassunto || "";
+      if (n.fonte_url) {
+        var a = card.querySelector(".news-fonte a");
+        a.href = n.fonte_url;
+        a.textContent = n.fonte_nome || "Leggi la notizia";
+      }
+      box.appendChild(card);
+    });
+  })
+  .catch(function () {
+    document.getElementById("news-lista").innerHTML = '<div class="segnaposto"><p>News momentaneamente non disponibili: riprova tra poco.</p></div>';
+  });
+</script>
+
+<!-- RETE VETRINA -->
+<div style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb400">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb400">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb400">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb400">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
+</div>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
+<script data-goatcounter="https://vetrinatermini.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
