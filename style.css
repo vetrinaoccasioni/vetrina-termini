@@ -328,3 +328,25 @@ header {
   color: #ffd97a;
   text-align: center;
 }
+
+.no-profit a {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Trafiletto in testa e in fondo a ogni pagina: servizio gratuito, senza scopo di lucro */
+.trafiletto {
+  background: #0d2342;
+  color: #ffd97a;
+  text-align: center;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  padding: 10px 14px;
+}
+.trafiletto a {
+  color: #ffffff;
+  text-decoration: underline;
+}
