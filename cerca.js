@@ -20,6 +20,12 @@
     { t: "Categoria: Bambini e giochi", d: "Articoli per bambini e giocattoli", u: "categorie.html#bambini", k: "bambini giochi giocattoli neonati" },
     { t: "Categoria: Strumenti e fai da te", d: "Attrezzi e utensili", u: "categorie.html#faidate", k: "strumenti fai da te attrezzi utensili" },
     { t: "Categoria: Giardino e agricoltura", d: "Piante, attrezzi e prodotti della terra", u: "categorie.html#giardino", k: "giardino agricoltura piante attrezzi" },
+    { t: "Categoria: Nautica e pesca", d: "Barche, gommoni, motori marini e attrezzatura da pesca", u: "categorie.html#nautica", k: "nautica barche gommoni pesca motori marini mare" },
+    { t: "Categoria: Prodotti tipici e alimentari", d: "Olio, vino, conserve, dolci e prodotti della terra", u: "categorie.html#prodotti", k: "prodotti tipici alimentari olio vino conserve dolci miele" },
+    { t: "Categoria: Musica, libri e film", d: "Strumenti musicali, libri, dischi, CD e DVD", u: "categorie.html#musica", k: "musica strumenti musicali libri dischi vinili film chitarra" },
+    { t: "Categoria: Bellezza e cura della persona", d: "Prodotti e articoli per bellezza e benessere", u: "categorie.html#bellezza", k: "bellezza profumi cosmetici cura persona benessere" },
+    { t: "Categoria: Corsi, lezioni e ripetizioni", d: "Lezioni private, corsi e ripetizioni scolastiche", u: "categorie.html#corsi", k: "corsi lezioni ripetizioni scuola lingue formazione" },
+    { t: "Categoria: Eventi e cerimonie", d: "Attrezzature e servizi per feste, matrimoni e cerimonie", u: "categorie.html#eventi", k: "eventi cerimonie matrimoni feste noleggio attrezzature" },
     { t: "Categoria: Varie", d: "Tutto il resto", u: "categorie.html#varie", k: "varie altro oggetti" },
     { t: "Privacy e cookie", d: "Come trattiamo i tuoi dati", u: "privacy.html", k: "privacy cookie dati personali" }
   ];

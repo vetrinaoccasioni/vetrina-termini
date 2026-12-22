@@ -298,3 +298,33 @@ header {
 /* Banner centrale lampeggiante dopo l'invio dell'annuncio */
 .banner-invio { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 999; background: #e6f4ea; color: #137333; border: 2px solid #34a853; border-radius: 14px; padding: 18px 22px; max-width: min(92vw, 480px); text-align: center; font-weight: 700; font-size: 1.05rem; box-shadow: 0 12px 40px rgba(0,0,0,.25); animation: lampeggia 0.8s ease-in-out infinite alternate; }
 @keyframes lampeggia { from { opacity: 1; } to { opacity: 0.5; } }
+
+/* Avviso sito privato sotto il nome del sito */
+.avviso-privato {
+  max-width: 680px;
+  margin: 4px auto 10px;
+  padding: 0 12px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: #ffffff;
+  opacity: 0.92;
+  text-align: center;
+}
+.avviso-privato a {
+  color: #ffd97a;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Riga in evidenza: progetto senza scopo di lucro */
+.no-profit {
+  max-width: 680px;
+  margin: 2px auto 10px;
+  padding: 0 12px;
+  font-size: 1.02rem;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #ffd97a;
+  text-align: center;
+}
