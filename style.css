@@ -350,3 +350,26 @@ header {
   color: #ffffff;
   text-decoration: underline;
 }
+
+/* Titolo animato pagina Categorie: scorre a destra e sinistra, lettere colorate */
+.titolo-animato {
+  overflow: hidden;
+  text-align: center;
+}
+.titolo-animato span {
+  display: inline-block;
+  background: linear-gradient(90deg, #1f4e79, #c98a12, #7a1f2b, #5a6e22, #1f4e79);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: scorrimento-titolo 7s ease-in-out infinite alternate, colori-titolo 9s linear infinite;
+}
+@keyframes scorrimento-titolo {
+  from { transform: translateX(-16%); }
+  to { transform: translateX(16%); }
+}
+@keyframes colori-titolo {
+  from { background-position: 0% 50%; }
+  to { background-position: 300% 50%; }
+}
