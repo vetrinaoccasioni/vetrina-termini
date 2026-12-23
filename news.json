@@ -1,6 +1,24 @@
 {
- "aggiornato": "2026-12-23T16:29:14+01:00",
+ "aggiornato": "2026-12-23T20:29:22+01:00",
  "notizie": [
+  {
+   "titolo": "«Vespeggiando con la Befana»: giro in Vespa il 6 gennaio con il Vespa Club",
+   "categoria": "Evento",
+   "data_evento": "6 gennaio 2027, ore 09:15",
+   "data_pubblicazione": "2026-12-23",
+   "riassunto": "Il Vespa Club Termini Imerese chiude le feste e apre il nuovo anno vespistico con «Vespeggiando con la Befana», un giro in Vespa in programma mercoledì 6 gennaio 2027. Appuntamento alle 09:15 in Piazza Duomo per la partenza, con rientro previsto per l'ora di pranzo.",
+   "fonte_nome": "VespaClub Termini Imerese (Facebook)",
+   "fonte_url": "https://www.facebook.com/100064645124254/posts/pfbid02KxKw9jeQGQ6jaxYDMni2rHYt8nViBwHqXa8ooZ24QZAqHRte2NvHYGmLnak2AhnUl/"
+  },
+  {
+   "titolo": "«Musica & Dance for Christmas» al Cine Teatro Eden",
+   "categoria": "Evento",
+   "data_evento": "28 dicembre 2026, ore 21:00",
+   "data_pubblicazione": "2026-12-23",
+   "riassunto": "Al Cine Teatro Eden arriva «Musica & Dance for Christmas», serata di musica, danza e cabaret promossa dalla Pro Loco Termini Imerese con artisti locali e il cabaret di Tony Carbone. Sul palco anche Aurora Lo Iacono e Vincenzo Candioto, dalla finale europea del Tour Music Fest, con la conduzione di Raimondo Pilato e Gaia Abbruzzo.",
+   "fonte_nome": "UNPLI Palermo / Pro Loco Termini Imerese (Facebook)",
+   "fonte_url": "https://www.facebook.com/61552379905765/posts/pfbid02sTJY6Ac8xeAZGkLdBHqqPXNs3EZ9X3TDCsBvW9uYmCcpYrhNmm5kQ148DPodHCcnl/"
+  },
   {
    "titolo": "Himera Winter Jam Vol. 2 a Villa Palmeri",
    "categoria": "Evento",
@@ -162,15 +180,6 @@
    "fonte_url": "https://buzzeventmap.com/event/379bf71c-a084-4065-99a8-63248952b00d",
    "riassunto": "Ultimi giorni per visitare «Alma Mater — Il grembo della Bellezza, della Memoria e della Creazione»: la personale del Maestro Carlo Capone e la collettiva internazionale che dialogano con l'arte antica del Museo Civico.",
    "titolo": "Mostra «Alma Mater» al Museo Civico Baldassare Romano"
-  },
-  {
-   "categoria": "Evento",
-   "data_evento": "29 dicembre 2026, ore 16:00 e 18:00",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Comune di Termini Imerese — Politiche Sociali (Facebook)",
-   "fonte_url": "https://www.facebook.com/politichesociali.terminiimerese/posts/pfbid02hJ14zgwSmGQ5rCRuFWypKfKA8RitNdsCvxCFB1ghkNXJTcq3bfteXYH4LdQ4cjdhl",
-   "riassunto": "Per il programma «Natale Famiglie 2026», al Cinema Eden doppia proiezione per i bambini del film «Il Re dei Re».",
-   "titolo": "Film per bambini al Cinema Eden: «Il Re dei Re»"
   }
  ]
 }
