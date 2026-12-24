@@ -65,7 +65,11 @@
         <label>Password (almeno 6 caratteri)
           <input type="password" id="reg-password" required autocomplete="new-password" minlength="6">
         </label>
-        <button type="submit" class="pulsante">Crea il mio account</button>
+                  <div style="display:flex;gap:10px;align-items:flex-start;background:#fff8ec;border:1px solid #f0dcb4;border-radius:10px;padding:12px 14px;margin:4px 0 18px">
+            <input type="checkbox" id="cf-cons" name="Autorizzazione_email" value="Sì, autorizzo" required style="margin-top:4px;transform:scale(1.2)">
+            <label for="cf-cons" style="font-weight:400;font-size:.92rem;color:#444;margin:0;line-height:1.5">Autorizzo Gianluca Bisesi a ricontattarmi e a inviarmi email informative e promozionali sui suoi servizi. Ho letto l'<a href="privacy.html">informativa privacy</a>. *</label>
+          </div>
+          <button type="submit" class="pulsante">Crea il mio account</button>
         <p class="nota">Registrandoti accetti la nostra <a href="privacy.html">informativa privacy</a>. Niente spam: la tua email serve solo per il tuo account.</p>
       </form>
     </div>
