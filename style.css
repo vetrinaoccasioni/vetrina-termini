@@ -373,3 +373,14 @@ header {
   from { background-position: 0% 50%; }
   to { background-position: 300% 50%; }
 }
+
+/* CENTRATURA GENERALE — regola di Gianluca del 24/12/2026: tutto centrato su tutti i siti, visione ottimale anche su smartphone */
+h1,h2,h3,h4{text-align:center}
+.header-inner{flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.brand{justify-content:center;text-align:center;align-items:center}
+.brand-link{text-align:center}
+.main-nav{justify-content:center;text-align:center}
+section p,.section-lead,.lead{text-align:center}
+.promo-banner{text-align:center}
+.site-footer,.footer-inner{text-align:center}
+ul,ol{list-style-position:inside}
