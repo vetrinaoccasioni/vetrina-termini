@@ -1,6 +1,15 @@
 {
- "aggiornato": "2026-12-23T22:29:44+01:00",
+ "aggiornato": "2026-12-24T08:29:43+01:00",
  "notizie": [
+  {
+   "titolo": "Mostra «Alma Mater» al Museo Civico Baldassare Romano",
+   "categoria": "Mostra",
+   "data_evento": "Dal 5 al 30 dicembre 2026",
+   "data_pubblicazione": "2026-12-24",
+   "riassunto": "Al Museo Civico «Baldassare Romano» è visitabile fino al 30 dicembre «Alma Mater», mostra internazionale che mette in dialogo arte contemporanea e patrimonio antico, ideata da Francesca Mezzatesta e curata da Fabio Lo Bono. Ospite d'onore è il maestro Carlo Capone, con una personale dedicata a mito, storia, musica e natura, affiancata da una collettiva di artisti siciliani, italiani e internazionali.",
+   "fonte_nome": "Exibart — Arte contemporanea e patrimonio antico in dialogo a Termini Imerese",
+   "fonte_url": "https://service.exibart.com/comunicati-stampa/arte-contemporanea-e-patrimonio-antico-in-dialogo-a-termini-imerese/"
+  },
   {
    "titolo": "Film per bambini «Il Re dei Re» al Cinema Eden",
    "categoria": "Evento",
@@ -144,15 +153,6 @@
    "fonte_url": "https://www.facebook.com/politichesociali.terminiimerese/posts/pfbid02hJ14zgwSmGQ5rCRuFWypKfKA8RitNdsCvxCFB1ghkNXJTcq3bfteXYH4LdQ4cjdhl",
    "riassunto": "Per il programma comunale «Natale Famiglie 2026», in Piazza Duomo c'è la Casa di Babbo Natale per i più piccoli, con foto e letterine.",
    "titolo": "Casa di Babbo Natale in Piazza Duomo"
-  },
-  {
-   "categoria": "Evento",
-   "data_evento": "23 dicembre 2026, ore 21:30",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Buzz Event Map — Eventi a Termini Imerese",
-   "fonte_url": "http://buzzeventmap.com/eventi/palermo/termini-imerese/dicembre",
-   "riassunto": "La sera della vigilia dell'antivigilia la Maggior Chiesa in Piazza Duomo ospita il tradizionale Concerto di Natale.",
-   "titolo": "Concerto di Natale alla Maggior Chiesa"
   },
   {
    "categoria": "Festa",
