@@ -1,6 +1,15 @@
 {
- "aggiornato": "2026-12-26T06:29:42+01:00",
+ "aggiornato": "2026-12-26T12:29:09+01:00",
  "notizie": [
+  {
+   "titolo": "FRUGO – Vintage District: il primo Vintage District di Termini il 27 dicembre a Villa Palmeri",
+   "categoria": "Evento",
+   "data_evento": "27 dicembre 2026, dalle ore 10:00 alle ore 18:00",
+   "data_pubblicazione": "2026-12-26",
+   "riassunto": "Domenica 27 dicembre Villa Palmeri ospita FRUGO – Vintage District, presentato dal Comune come il primo Vintage District della città, nato da un'idea di Marika e Claudia: non un semplice mercatino, ma uno spazio di incontro con vintage, second hand, artigianato, musica e riuso, a ingresso gratuito. Nella stessa giornata si svolge anche la seconda edizione della Himera Winter Jam, dedicata alla cultura hip hop e street.",
+   "fonte_nome": "Città di Termini Imerese (Facebook)",
+   "fonte_url": "https://www.facebook.com/100063887733829/posts/pfbid0AL3jTru5EMN1T2JAcj65wvVBpJpUXJHgAaDoEBhTDVDkmu8ENvgsGZvczug6nmpxl/"
+  },
   {
    "titolo": "Nuovo ambulatorio di pediatria e genetica Aress Fabiola in via Mola",
    "categoria": "Inaugurazione",
@@ -171,15 +180,6 @@
    "fonte_url": "http://buzzeventmap.com/eventi/palermo/termini-imerese/dicembre",
    "riassunto": "Il giorno di Santo Stefano il Coro Stesicoro si esibisce nella Chiesa Maria SS. della Consolazione per il concerto natalizio.",
    "titolo": "Concerto di Natale del Coro Stesicoro"
-  },
-  {
-   "categoria": "Evento",
-   "data_evento": "27 dicembre 2026",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Piazza in Festa — Eventi a Termini Imerese",
-   "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese",
-   "riassunto": "Giornata piena il 27: Frugo Christmas Edition a Villa Palmeri (10:00–18:00), «Unframed – Oltre la tela» al Museo Civico Baldassare Romano (18:00–20:00) e «La leggenda della fiera incantata» del TeatroZeta alla Chiesa di Santa Caterina (18:30).",
-   "titolo": "Il 27 dicembre a Termini: Frugo Christmas Edition, teatro e arte"
   }
  ]
 }
