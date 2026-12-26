@@ -1,6 +1,33 @@
 {
- "aggiornato": "2026-12-26T12:29:09+01:00",
+ "aggiornato": "2026-12-26T14:29:36+01:00",
  "notizie": [
+  {
+   "titolo": "Mostra collettiva «Dialoghi d'Arte» di Officina d'Arte",
+   "categoria": "Mostra",
+   "data_evento": "Dal 30 dicembre 2026 al 10 gennaio 2027",
+   "data_pubblicazione": "2026-12-26",
+   "riassunto": "L'associazione culturale Officina d'Arte annuncia «Dialoghi d'Arte», una mostra collettiva in programma a Termini Imerese dal 30 dicembre al 10 gennaio. In esposizione anche nuovi quadri degli artisti dell'associazione, che invita amici e appassionati a visitare la rassegna nel periodo delle feste.",
+   "fonte_nome": "Officina d'Arte (Facebook)",
+   "fonte_url": "https://www.facebook.com/officinadarteterminiimerese/posts/pfbid02UXftkPdMabrAuUfuJYJyXQN4xBP7Wjkap6daRqCa9a9nyNM4k1uuF2BKH23gSrfsl"
+  },
+  {
+   "titolo": "«La Leggenda della Fiera Incantata» alla Chiesa di Santa Caterina",
+   "categoria": "Evento",
+   "data_evento": "27 dicembre 2026, ore 18:30",
+   "data_pubblicazione": "2026-12-26",
+   "riassunto": "Tra gli appuntamenti del programma comunale «Merry Christmas Termini Imerese» c'è «La Leggenda della Fiera Incantata», in programma domenica 27 dicembre alle 18:30 nella Chiesa di Santa Caterina d'Alessandria, sede del TeatroZeta. Un appuntamento natalizio per famiglie e bambini nel cuore di Termini Alta.",
+   "fonte_nome": "Comune di Termini Imerese — terminiimerese.comune.digital",
+   "fonte_url": "https://terminiimerese.comune.digital/socialnews/i/61ff699217dc723d8525c1178a377b4d/il-natale-termini-imerese-magia-tradizione-e-divertimento-tutta-la-famiglia-il-natale-continua-regala"
+  },
+  {
+   "titolo": "«Unframed – Oltre la tela» al Museo Civico Baldassare Romano",
+   "categoria": "Mostra",
+   "data_evento": "Dal 13 dicembre 2026 al 3 gennaio 2027",
+   "data_pubblicazione": "2026-12-26",
+   "riassunto": "Al Museo Civico «Baldassare Romano» è in corso «Unframed – Oltre la tela», una rassegna visitabile fino al 3 gennaio 2027. Tra gli appuntamenti in calendario anche le giornate del 27 dicembre e del 3 gennaio, dalle 18:00 alle 20:00, per scoprire la mostra nel periodo delle feste.",
+   "fonte_nome": "Piazza in Festa — Eventi a Termini Imerese",
+   "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese"
+  },
   {
    "titolo": "FRUGO – Vintage District: il primo Vintage District di Termini il 27 dicembre a Villa Palmeri",
    "categoria": "Evento",
@@ -153,33 +180,6 @@
    "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese",
    "riassunto": "La sera del 30 dicembre il Cinema Eden ospita lo spettacolo teatrale «La Giara»: un appuntamento di teatro per chiudere l'anno in città, tra gli eventi del cartellone natalizio termitano.",
    "titolo": "Teatro al Cinema Eden: «La Giara»"
-  },
-  {
-   "categoria": "Evento",
-   "data_evento": "21–23 dicembre (16:00–20:00) e 27–29 dicembre (10:00–13:00)",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Comune di Termini Imerese — Politiche Sociali (Facebook)",
-   "fonte_url": "https://www.facebook.com/politichesociali.terminiimerese/posts/pfbid02hJ14zgwSmGQ5rCRuFWypKfKA8RitNdsCvxCFB1ghkNXJTcq3bfteXYH4LdQ4cjdhl",
-   "riassunto": "Per il programma comunale «Natale Famiglie 2026», in Piazza Duomo c'è la Casa di Babbo Natale per i più piccoli, con foto e letterine.",
-   "titolo": "Casa di Babbo Natale in Piazza Duomo"
-  },
-  {
-   "categoria": "Festa",
-   "data_evento": "Dal 20 dicembre 2026 al 3 gennaio 2027, rappresentazioni 16:30–19:30",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Piazza in Festa — Eventi a Termini Imerese",
-   "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese",
-   "riassunto": "Il Presepe Vivente torna tra i vicoli del centro: ingresso da Piazza Duomo e percorso in Via Giuseppe Mazzini 5, con figuranti e scene della Natività.",
-   "titolo": "Presepe Vivente di Termini Imerese"
-  },
-  {
-   "categoria": "Evento",
-   "data_evento": "26 dicembre 2026, ore 19:00",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Buzz Event Map — Eventi a Termini Imerese",
-   "fonte_url": "http://buzzeventmap.com/eventi/palermo/termini-imerese/dicembre",
-   "riassunto": "Il giorno di Santo Stefano il Coro Stesicoro si esibisce nella Chiesa Maria SS. della Consolazione per il concerto natalizio.",
-   "titolo": "Concerto di Natale del Coro Stesicoro"
   }
  ]
 }
