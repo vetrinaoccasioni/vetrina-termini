@@ -1,6 +1,15 @@
 {
- "aggiornato": "2026-12-24T08:29:43+01:00",
+ "aggiornato": "2026-12-26T02:30:01+01:00",
  "notizie": [
+  {
+   "titolo": "«StraTermini – La Camminata del Sorriso»: appuntamento il 13 giugno 2027",
+   "categoria": "Evento",
+   "data_evento": "13 giugno 2027",
+   "data_pubblicazione": "2026-12-26",
+   "riassunto": "ASD Atletica Termini Imerese ha ricordato in questi giorni di festa la data da segnare in calendario: domenica 13 giugno 2027 torna «StraTermini – La Camminata del Sorriso», camminata inclusiva aperta a tutti per promuovere sport, solidarietà e condivisione, senza barriere. Un appuntamento che unisce movimento e gesti concreti per gli altri, nel segno dello slogan «lo sport è per tutti».",
+   "fonte_nome": "StraTermini La Camminata del Sorriso (Facebook)",
+   "fonte_url": "https://www.facebook.com/61597188822677/posts/pfbid023APiApCUk9keV787Nbyq5GSbvQTT63zNPM6KyqCbmvFX47pr4EdhHBNKWidsSgU3l/"
+  },
   {
    "titolo": "Mostra «Alma Mater» al Museo Civico Baldassare Romano",
    "categoria": "Mostra",
@@ -110,15 +119,6 @@
    "titolo": "«Oltre i libri»: laboratori, cinema e teatro per bambini nel Natale termitano"
   },
   {
-   "categoria": "Evento",
-   "data_evento": "23 dicembre 2026, ore 19:00",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Comune di Termini Imerese — terminiimerese.comune.digital",
-   "fonte_url": "https://terminiimerese.comune.digital/socialnews/i/0861ea44755f122cfb2e7c43d4ee6140/il-23-dicembre-termini-imerese-si-veste-di-musica-una-giornata-speciale-due-appuntamenti-imperdibili-ununica-gr",
-   "riassunto": "Il 23 dicembre Termini Imerese dedica un'intera giornata alla musica: si apre alle 19:00 al Cineteatro Eden con il Palermo Spiritual Ensemble, concerto tra musica e spiritualità a ingresso gratuito fino a esaurimento posti, prima dell'esperienza a lume di candela in Duomo delle 21:30.",
-   "titolo": "Palermo Spiritual Ensemble in concerto al Cineteatro Eden"
-  },
-  {
    "categoria": "Mostra",
    "data_evento": "28 e 29 dicembre 2026",
    "data_pubblicazione": "2026-12-22",
@@ -135,15 +135,6 @@
    "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese",
    "riassunto": "La sera del 30 dicembre il Cinema Eden ospita lo spettacolo teatrale «La Giara»: un appuntamento di teatro per chiudere l'anno in città, tra gli eventi del cartellone natalizio termitano.",
    "titolo": "Teatro al Cinema Eden: «La Giara»"
-  },
-  {
-   "categoria": "Festa",
-   "data_evento": "22 e 23 dicembre 2026, dalle 16:00 alle 20:00",
-   "data_pubblicazione": "2026-12-22",
-   "fonte_nome": "Piazza in Festa — Eventi a Termini Imerese",
-   "fonte_url": "https://sicilia.piazzainfesta.it/termini-imerese",
-   "riassunto": "In Piazza Duomo torna il Villaggio di Natale con i mercatini: bancarelle, prodotti tipici e atmosfera natalizia nel cuore della città, oggi e domani pomeriggio.",
-   "titolo": "Villaggio di Natale: mercatini in Piazza Duomo"
   },
   {
    "categoria": "Evento",
